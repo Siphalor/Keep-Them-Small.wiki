@@ -1,6 +1,7 @@
 # Keep Them Small
 ## About
 **Keep Them Small** is a game about closing circles before they are too big. 
+
 _Currently it only works on mobile devices._
 
 ## Start Playing
