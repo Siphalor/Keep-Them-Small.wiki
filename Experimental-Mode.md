@@ -1,3 +1,4 @@
+[[Home|Home]] → [[Modes|Modes]]
 ## General
 The **Experimental Mode** is a mode for testing features and items. 
 
