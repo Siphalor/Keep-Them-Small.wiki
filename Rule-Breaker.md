@@ -1,5 +1,7 @@
+[[Home|Home]] → [[Items|Items]]
 ## General
 Colour: Green
+
 Closing: Automatically (_Don't touch it!_)
 
 ## Actions
