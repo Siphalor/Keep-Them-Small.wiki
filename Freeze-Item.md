@@ -1,3 +1,4 @@
+[[Home|Home]] → [[Items|Items]]
 ## General
 Colour: Cyan | Light Cyan
 
