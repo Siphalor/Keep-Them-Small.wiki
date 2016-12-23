@@ -1,7 +1,6 @@
 [[Home|Home]]
+
 [[Modes|Modes]]
-* [[Classic|Classic Mode]]
-* [[All The Items|All The Items]]
 * [[Experimental|Experimental Mode]]
 
 [[Items|Items]]
