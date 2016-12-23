@@ -4,6 +4,6 @@
 * [[Experimental Mode|Experimental Mode]]
 
 [[Items|Items]]
-* [[Closer Item|Closer Item]]
+* [[Clear Item|Clear Item]]
 * [[Freeze Item|Freeze Item]]
 * [[Rule Breaker Item|Rule Breaker]]
