@@ -1,3 +1,4 @@
+[[Home|Home]] → [[Items|Items]]
 ## General 
 Colour: Yellow
 
