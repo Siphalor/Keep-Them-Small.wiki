@@ -1,5 +1,6 @@
 ## General 
 Colour: Yellow
+Closes: Automatically (Loses item)
 
 ## Actions
 When tapped while opening it'll reset all circles but the items will be kept. 
