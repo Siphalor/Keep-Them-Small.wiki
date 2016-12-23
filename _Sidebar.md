@@ -1,7 +1,7 @@
 [[Home|Home]]
 
 [[Modes|Modes]]
-* [[Experimental|Experimental Mode]]
+* [[Experimental Mode|Experimental Mode]]
 
 [[Items|Items]]
 * [[Closer Item|Closer Item]]
