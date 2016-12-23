@@ -6,3 +6,5 @@ If you tap it while it's opening it'll cause all circles to stop their motion.
 Former normal white circles would become light cyan to indicate that they're frozen. All items would be kept. 
 
 Frozen circles can only enter a normal state again if they are replaced by another Item like the [[Rule Breaker|Rule Breaker]] and then start to grow. 
+
+_Please remember that this item has to be closed!_
