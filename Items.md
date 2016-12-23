@@ -1,3 +1,4 @@
+[[Home|Home]]
 ## About
 Items are special colorized circles occurring in some [modes](Modes). 
 
