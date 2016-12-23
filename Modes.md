@@ -4,5 +4,5 @@
 ## List of all Modes
 * **Classic**: It's just the standard mode, nothing special. 
 * **All The Items**: All tested items which are available. 
-* **Experimental**: A mode to test new features and items. 
+* **[[Experimental|Experimental Mode]]**: A mode to test new features and items. 
 
