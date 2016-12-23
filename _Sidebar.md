@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[Home|Keep Them Small Wiki]]
 
 [[Modes|Modes]]
 * [[Classic|Classic Mode]]
