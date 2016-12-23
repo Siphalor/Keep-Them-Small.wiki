@@ -5,7 +5,7 @@ _Currently it only works on mobile devices._
 
 ## Start Playing
 To play the game just open your browser's JavaScript console and paste the code. 
-Afterwards execute the function `kts`.
+Afterwards execute the `function kts()`.
 
 ## Getting Started
 In **Keep Them Small** there are different [modes](Modes). 
