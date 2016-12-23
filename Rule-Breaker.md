@@ -1,5 +1,6 @@
 ## General
 Colour: Green
+Closing: Automatically (_Don't touch it!_)
 
 ## Actions
 When tapped it will cause you to [[lose|Losing Game]]. 
