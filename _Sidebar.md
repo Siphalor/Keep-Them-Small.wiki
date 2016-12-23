@@ -1,5 +1,4 @@
-[[Home|Keep Them Small Wiki]]
-
+[[Home|Home]]
 [[Modes|Modes]]
 * [[Classic|Classic Mode]]
 * [[All The Items|All The Items]]
