@@ -9,10 +9,10 @@ To play the game just open your browser's JavaScript console and paste the code.
 Afterwards execute the `function kts()`.
 
 If you like to save it local as a bookmark, do the following:
-1 Create a new bookmark 
-2 Copy the code
-3 Change the URL of the bookmark to your copied text with a `javascript:(` in front of it and a `)()` behind it. 
-4 For thebest experience open <about:blank> and then execute your bookmark.
+1. Create a new bookmark 
+1. Copy the code
+1. Change the URL of the bookmark to your copied text with a `javascript:(` in front of it and a `)()` behind it. 
+1. For the best experience open <about:blank> and then execute your bookmark.
 
 ## Getting Started
 In **Keep Them Small** there are different [modes](Modes). 
