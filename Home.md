@@ -9,6 +9,7 @@ To play the game just open your browser's JavaScript console and paste the code.
 Afterwards execute the `function kts()`.
 
 If you like to save it local as a bookmark, do the following:
+
 1. Create a new bookmark 
 1. Copy the code
 1. Change the URL of the bookmark to your copied text with a `javascript:(` in front of it and a `)()` behind it. 
