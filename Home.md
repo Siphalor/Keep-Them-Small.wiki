@@ -13,6 +13,8 @@ How to "install" it to your browser:
 4. Open your bookmark. 
 5. Enjoy!
 
+If you like to play a specific version just copy the code from [kts.js](https://raw.githubusercontent.com/Siphalor/Keep-Them-Small/master/kts.js) and add an `javascript:(` in front of it and a `)()` at its end. Then just use this text as the URL of a bookmark, open "about:blank" and execute the bookmark. 
+
 **_Currently it seems that there's a problem with support for Android devices!_**
 
 ## Getting Started
