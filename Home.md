@@ -13,6 +13,8 @@ How to "install" it to your browser:
 4. Open your bookmark. 
 5. Enjoy!
 
+**_Currently it seems that there's a problem with support for Android devices!_**
+
 ## Getting Started
 In **Keep Them Small** there are different [modes](Modes). 
 Each mode have different features such as [items](Items) and special settings. 
