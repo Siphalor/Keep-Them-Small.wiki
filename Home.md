@@ -28,3 +28,7 @@ When progressing the circles will grow faster and more often.
 If you don't get a circle you'll [[lose|Losing Game]]. 
 
 Play and try to get the highest highscore!
+
+## Usage Permissions
+ * Feel free to publish this game but please add a link to this repository and don't say it's your game. 
+ * If you like to change some code or add your own features, please do this as a pull request or just notify me. 
