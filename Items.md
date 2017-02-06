@@ -8,3 +8,4 @@ Depending on what item they carry the circles have some special behaviour.
 * [[Clear Item|Clear Item]]
 * [[Freeze Item|Freeze Item]]
 * [[Rule Breaker|Rule Breaker]]
+* [[Logic Item|Logic Item]]
