@@ -6,3 +6,4 @@
 * **Classic**: It's just the standard mode, nothing special. 
 * **[[All The Items|All The Items]]**: All tested items which are available. 
 * **[[Experimental|Experimental Mode]]**: A mode to test new features and items. 
+* **[[Think!|Think!]]**: A mode more about logic things and thinking. 
