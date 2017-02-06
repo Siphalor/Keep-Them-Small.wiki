@@ -1,1 +1,0 @@
-Im currently thinking about mod support. That means if implemented there would be the opportunity for other programmers to add new items and modes. 
