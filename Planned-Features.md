@@ -1,9 +1,11 @@
 [[Home|Home]]
 
-##General
-* Mod support (can add modes and items)
+## General
+* __(__ Mod support (can add modes and items) __)__ \*
+* Add configuration page
 
-##Display
-* Desktop support 
+## Display
+* __(__ Desktop support __)__ \*
 * Landscape mode support 
-* Improve screen displayed when you lost
+
+\* Currently not important 
