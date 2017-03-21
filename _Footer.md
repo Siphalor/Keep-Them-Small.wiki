@@ -1,1 +1,1 @@
-_Keep Them Small_ by Siphalor
+_Keep Them Small_ by [Siphalor](siphalor.lima-city.de)
