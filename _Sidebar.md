@@ -2,8 +2,8 @@
 
 [[Modes|Modes]]
 * Classic
-* [[Experimental|Experimental Mode]]
 * [[All The Items|All The Items]]
+* [[Experimental|Experimental Mode]]
 * [[Think!|Think!]]
 
 [[Items|Items]]
