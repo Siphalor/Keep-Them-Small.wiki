@@ -4,7 +4,7 @@ Colour: Yellow
 
 Closing: Automatically (Loses item)
 
-## Actions
-When tapped while opening it'll reset all circles but the items will be kept. 
+Score: Gives one normal score and one further score for each three circles caused to close. 
 
-If you use it while there are some [[frozen circles|Freeze Item]] it will turn them into [[Freeze Items|Freeze Item]].
+## Actions
+When tapped while opening it'll delete the items of all currently opening circles and close them. 
