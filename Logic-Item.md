@@ -1,9 +1,9 @@
 [[Home]] → [[Items]]
 
 ## General
-*Color:* Grey (with white symbol on it)
+**Color:** Grey (with white symbol on it)
 
-*Closing:* Doesn't close automatically 
+**Closing:** Doesn't close automatically 
 
 ## Actions
 You have to close this circle when there's the right score, depending on the shown symbol:
