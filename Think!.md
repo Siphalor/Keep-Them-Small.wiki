@@ -1,3 +1,5 @@
+[[Home]] → [[Modes]]
+
 ## About
 Mode which is more about thinking instead of only reflexes. 
 
