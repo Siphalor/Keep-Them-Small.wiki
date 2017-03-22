@@ -9,7 +9,7 @@ _Number_ (eg. `II`): Lower priority, planned
 * `II`: Ingame wiki
 * `II`: New items for mode [[Think!|Think!]]
 * `III`: Desktop support
-* `-`: Mod support (can add modes and items)
+* `-`: Mod support (mods could add modes and items)
 
 ## Display
 * `II`: Mobile landscape mode support 
