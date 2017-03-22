@@ -1,4 +1,5 @@
-[[Home|Home]]
+[[Home]]
+
 ### Priority system
 `I`: Top priority (working on it)  
 _Number_ (eg. `II`): Lower priority, planned  
