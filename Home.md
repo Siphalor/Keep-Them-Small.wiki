@@ -8,6 +8,8 @@ _Currently it only works on mobile devices._
 ### General
 Open [this page](https://siphalor.lima-city.de/kts/play.php) to play with the latest release. 
 
+_On iOS|Safari_ you can also open the website's options and select "To home screen". If you confirm it you can use it almost like a real app. 
+
 ### JavaScript as Bookmark (iOS|Safari only)
 How to "install" it to browser:
 
@@ -29,7 +31,7 @@ The white circles on the screen randomly starts to grow. It's your task to preve
 When progressing the circles appear more frequently and grow faster. 
 If a circle gets too big you'll [[lose|Losing Game]]. 
 
-Play and try it again and again to get the highest highscore!
+Play and try it again and again to get the highest score!
 
 ## Usage Permissions
  * Feel free to publish this game but please add a link to this repository and don't say it's your game. 
