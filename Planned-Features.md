@@ -7,9 +7,9 @@ _Number_ (eg. `II`): Lower priority, planned
 
 ## General
 * `I`: Add configuration page
-* `II`: Ingame wiki
+* `I`: Ingame wiki
 * `II`: New items for mode [[Think!|Think!]]
-* `III`: Desktop support
+* ✔️: Desktop support 
 * `-`: Mod support (mods could add modes and items)
 
 ## Display
