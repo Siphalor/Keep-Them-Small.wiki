@@ -2,11 +2,9 @@
 ## About
 **Keep Them Small** is a game about closing circles before they are too big. 
 
-_Currently it only works on mobile devices._
-
 ## Start Playing
 ### General
-Open [this page](https://siphalor.lima-city.de/kts/play.php) to play with the latest release. 
+Open [this page](https://siphalor.lima-city.de/kts/play.php) to play the latest release. 
 
 _On iOS|Safari_ you can also open the website's options and select "To home screen". If you confirm it you can use it almost like a real app. 
 
